@@ -1,11 +1,11 @@
-# MochiTree
+# Christmas Tree
 
 一棵挂着 64 只麻薯青蛙的 3D 装置艺术页。单文件 HTML，打开就是极光穹顶、镜面湖与星光夜庭。
 
-[![GitHub stars](https://img.shields.io/github/stars/zihao1125/mochi-tree?style=flat-square&labelColor=0b0b0d&color=e6cfa3)](https://github.com/zihao1125/mochi-tree/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/zihao1125/christmas-tree?style=flat-square&labelColor=0b0b0d&color=e6cfa3)](https://github.com/zihao1125/christmas-tree/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-e6cfa3?style=flat-square&labelColor=0b0b0d)](LICENSE)
 
-![MochiTree](docs/cover.jpg)
+![Christmas Tree](docs/cover.jpg)
 
 ## 亮点
 
@@ -20,13 +20,13 @@
 
 ## 从抖音来的朋友
 
-- 直接用电脑浏览器打开 **https://zihao1125.github.io/mochi-tree/**（或本地打开 `index.html`）就能玩，不用注册、不装任何东西。
+- 直接用电脑浏览器打开 **https://zihao1125.github.io/christmas-tree/**（或本地打开 `index.html`）就能玩，不用注册、不装任何东西。
 - 开场先点蜡封启封贺卡，看到「Merry Christmas」那一屏后点任意处融雾入林，才进入主场景。
 - 拖动画面转视角，滚轮缩放，点麻薯肚子会陷下去，按住可以拎起来。
 - 手机端 3D 负载较重，建议用电脑看全效果。
 - 喜欢的话，点一下右上角的猫头图标（GitHub Star），或仓库右上角的 **Star**——这棵树能不能长到更多人的时间线里，就靠这一下。
 
-如果它让你多停了两秒，欢迎顺手 [点个 Star](https://github.com/zihao1125/mochi-tree/stargazers)。
+如果它让你多停了两秒，欢迎顺手 [点个 Star](https://github.com/zihao1125/christmas-tree/stargazers)。
 
 ## 运行
 
