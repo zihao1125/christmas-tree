@@ -5767,7 +5767,7 @@
         }
       });
 
-      // Photorealistic Overhead MochiServe Nozzle (`sp-hood` + Emerging Stretching Mochi Frog!)
+      // Photorealistic Overhead Nozzle (`sp-hood` + Emerging Stretching Mochi Frog!)
       const nozzleGroup = new THREE.Group();
       nozzleGroup.position.set(0, STAR_HOME_Y + 1.32, 0.25);
       nozzleGroup.visible = false;
@@ -5926,7 +5926,7 @@
 
       function loadUserCards() {
         try {
-          const raw = localStorage.getItem('mochi_tree_cards_v2');
+          const raw = localStorage.getItem('christmas_tree_cards_v2');
           if (!raw) return [];
           const arr = JSON.parse(raw);
           return Array.isArray(arr) ? arr.slice(0, 10) : [];
@@ -5938,7 +5938,7 @@
       function saveUserCards() {
         try {
           const custom = greetingCards3D.map((g) => g.data).filter((d) => d.userCreated);
-          localStorage.setItem('mochi_tree_cards_v2', JSON.stringify(custom));
+          localStorage.setItem('christmas_tree_cards_v2', JSON.stringify(custom));
         } catch (_) {}
       }
 
@@ -6901,7 +6901,7 @@
       });
 
       // Bilingual (ZH / EN) Apple visionOS Floating Micro-HUD Tooltip Wiring
-      const LANG_STORAGE_KEY = 'mochitree_lang_v1';
+      const LANG_STORAGE_KEY = 'christmastree_lang_v1';
       let currentLang = 'zh';
       try {
         const savedLang = localStorage.getItem(LANG_STORAGE_KEY);
@@ -8116,7 +8116,7 @@
             triggerFogBreathCloud(false);
           } else if (e.code === 'Space' || e.code === 'Enter' || e.code === 'Escape') {
             e.preventDefault();
-            enterFullMochiTreeStage();
+            enterFullChristmasTreeStage();
           }
           return;
         }
@@ -8188,7 +8188,7 @@
       }
 
       // =========================================================================
-      // 12B. 3-Chapter Greeting Card -> Hero Mochi Frog Blessing -> MochiTree Stage
+      // 12B. 3-Chapter Greeting Card -> Hero Mochi Frog Blessing -> ChristmasTree Stage
       // =========================================================================
       const introCardCurtainEl   = document.getElementById('introCardCurtain');
       const introCardBookEl      = document.getElementById('introCardBook');
@@ -9453,8 +9453,8 @@
         }, 1280);
       }
 
-      // Transition Chapter II -> Chapter III (Hero Frog merges into Full 3D Spatial MochiTree)
-      function enterFullMochiTreeStage() {
+      // Transition Chapter II -> Chapter III (Hero Frog merges into Full 3D Spatial ChristmasTree)
+      function enterFullChristmasTreeStage() {
         if (introCeremony.phase !== 'blessing') return;
         introCeremony.phase = 'tree';
         meltAndCloseFogMirror();
@@ -9491,7 +9491,7 @@
 
       if (blessingBackdropEl) {
         blessingBackdropEl.addEventListener('click', () => {
-          enterFullMochiTreeStage();
+          enterFullChristmasTreeStage();
         });
       }
 
@@ -9546,7 +9546,7 @@
       }
 
       // Top-Right GitHub Star Icon + 30-Second Active Exploration Gentle Whisper
-      const GH_STAR_STORAGE_KEY = 'mochitree_gh_star_done_v1';
+      const GH_STAR_STORAGE_KEY = 'christmastree_gh_star_done_v1';
       const githubStarBtnEl     = document.getElementById('githubStarBtn');
       const githubWhisperEl     = document.getElementById('githubGentleWhisper');
       const githubWhisperLinkEl = document.getElementById('githubWhisperLink');
@@ -9788,7 +9788,7 @@
           if (!introCeremony.isPettingHero) {
             introCeremony.blessingElapsed += dt;
             if (introCeremony.blessingElapsed >= introCeremony.blessingDuration) {
-              enterFullMochiTreeStage();
+              enterFullChristmasTreeStage();
             }
           }
           if (blessingProgressEl) {
